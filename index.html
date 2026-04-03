@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shinchan Homepage</title>
+</head>
+<body link="#0000FF" alink="#FF4500" vlink="#800080">
+
+    <header>
+        <table border="0" width="90%" cellpadding="0" cellspacing="0" align="center">
+            <tr>
+                <td align="center">
+                    <img src="assets/shin-chan-banner.jpg" alt="Shinchan Banner" width="100%">
+                </td>
+                <td align="center">
+                    <img src="assets/naughtiest-son.jpg" alt="Crayon Shinchan Text" width="250">
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <nav align="center">
+        <a href="#game">Shinchan: Shiro and the Coal Town Game</a> 
+        &nbsp;&nbsp;&nbsp;&nbsp; 
+        <a href="#characters">Characters</a> 
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="#favorite">Who's your favorite?</a>
+    </nav>
+
+    <main>
+        <section id="game">
+            <div align="center">
+                <h2>Shinchan: Shiro and the Coal Town</h2>
+                <h3>(Available on: Nintendo Switch and Windows PC)</h3>
+                <video src="assets/shinchan-and-the-coal-town.mp4" controls width="800" height="500"></video>
+            </div>
+        </section>
+
+        <section id="characters">
+            <br><br><br>
+            <table border="0" cellpadding="15" align="center" width="90%">
+                <tr>
+                    <th colspan="3" align="center">
+                        <h2>The Characters</h2>
+                    </th>
+                </tr>
+                
+                <tr>
+                    <td align="center" valign="top" width="33%">
+                        <article>
+                            <h3>Shinnosuke Nohara (Shinchan)</h3>
+                            <img src="assets/character-shinchan.png" alt="Shinchan" width="100">
+                            <p>The mischievous 5-year-old protagonist known for his hilarious antics and love of choco chips.</p>
+                        </article>
+                    </td>
+                    <td align="center" valign="top" width="33%">
+                        <article>
+                            <h3>Misae Nohara (Mom)</h3>
+                            <img src="assets/character-misae.webp" alt="Misae" width="100">
+                            <p>Shinchan's short-tempered but loving mother, always trying to keep him in line.</p>
+                        </article>
+                    </td>
+                    <td align="center" valign="top" width="33%">
+                        <article>
+                            <h3>Hiroshi Nohara (Dad)</h3>
+                            <img src="assets/character-hiroshi.webp" alt="Hiroshi" width="100">
+                            <p>The laid-back father who works at a company and enjoys his evening beer.</p>
+                        </article>
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td align="center" valign="top">
+                        <article>
+                            <h3>Himawari (Sister)</h3>
+                            <img src="assets/character-himawari.png" alt="Himawari" width="100">
+                            <p>The youngest of the Noharas. Loves shiny objects and brand name goods. Smiles sideways, like Shinchan.</p>
+                        </article>
+                    </td>
+                    <td align="center" valign="top">
+                        <article>
+                            <h3>Yukino Nohara (Shiro)</h3>
+                            <img src="assets/character-shiro.png" alt="Shiro" width="100">
+                            <p>The family dog — small, fluffy, and sometimes the most sensible member of the household.</p>
+                        </article>
+                    </td>
+                    <td align="center" valign="top">
+                        <article>
+                            <h3>Toru Kazama</h3>
+                            <img src="assets/character-toru-kazama.webp" alt="Kazama" width="100">
+                            <p>The smart and responsible friend of Shinchan, often the voice of reason in the group.</p>
+                        </article>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="favorite">
+            <h2>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Who's your favorite?</h2>
+            
+            <form action="#">
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Who's your favorite character? 
+                    <select name="favorite">
+                        <option value="shinchan">Shinchan</option>
+                        <option value="mom">Misae Nohara (Mom)</option>
+                        <option value="dad">Hiroshi Nohara (Dad)</option>
+                        <option value="sister">Himawari (Sister)</option>
+                        <option value="shiro">Yukino Nohara (Shiro)</option>
+                        <option value="kazama">Toru Kazama</option>
+                    </select>
+                </p>
+                <br>
+                <h4>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Character not in the list? Write their name below:</h4>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Your other favourite character: <input type="text" name="other_char" placeholder="Enter character name"></p>
+                
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Why do you like this character?</p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<textarea name="reason" rows="5" cols="80" placeholder="State your reasons in a couple of lines..."></textarea></p>
+                
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tell us a bit more about yourself</h3>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Your Name: <input type="text" name="username" placeholder="Enter your name"></p>
+                
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Your Gender: 
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label> 
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                </p>
+                
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Your Date of Birth: <input type="date" name="dob"></p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Your Email: <input type="email" name="email" placeholder="Enter your email"></p>
+                <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" value="Submit"></p>
+            </form>
+        </section>
+    </main>
+
+    <br>
+    <footer>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&copy; 2025 Programming4</p> 
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get in touch with us: <a href="mailto:shinchan-lovers@justlearninghtml.com">shinchan-lovers@justlearninghtml.com</a></p>
+    </footer>
+
+</body>
+</html>
